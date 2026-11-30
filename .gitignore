@@ -13,7 +13,7 @@ env/
 
 # Python packages
 build/
-dist/
+
 *.egg-info/
 
 # ==========================================
