@@ -1,5 +1,13 @@
 # ToDo : v2.0
 
+
+## Download
+
+GitHub cannot preview `.exe` files directly. 
+Its on github side of fault, To download the application, open the `dist` folder, select `GlotonyTodo.exe`, and click the **Raw** button. 
+The download will start automatically.
+thank you for understooding
+
 ToDo : v2.0 is a revival of desktop to-do application built with **Python** and **PyQt6**. It organizes tasks into three columns and in this update keeps a dated history of previous boards.
 
 ## Features
