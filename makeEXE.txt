@@ -1,0 +1,2 @@
+cd "C:\Users\nikam\Desktop\To Do"
+python -m PyInstaller --onefile --windowed --icon=alien.ico --name=GlotonyTodo app.py

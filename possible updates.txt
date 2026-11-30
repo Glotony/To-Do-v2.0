@@ -1,0 +1,16 @@
+Possible Updates 
+
+
+Custom app icon in the window title bar.
+
+
+
+Save tasks permanently, even after closing the app.
+
+
+
+A polished dark theme.
+
+
+
+Installer (.setup.exe) so you can install it like a real application.
