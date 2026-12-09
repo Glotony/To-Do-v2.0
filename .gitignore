@@ -64,5 +64,8 @@ Desktop.ini
 
 .DS_Store
 
-
+# Unnecessary project files
 Next Update.txt
+makeEXE.txt
+possible updates.txt
+alien.ico
