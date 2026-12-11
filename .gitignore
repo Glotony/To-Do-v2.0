@@ -50,7 +50,8 @@ htmlcov/
 
 # Keep example environment files
 !.env.example
-
+dist/
+GlotonyTodo.spec
 # ==========================================
 # WINDOWS
 # ==========================================
