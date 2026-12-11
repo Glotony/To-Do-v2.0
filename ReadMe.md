@@ -4,7 +4,9 @@
 ## Download
 
 GitHub cannot preview `.exe` files directly. 
-Its on github side of fault, To download the application, open the `dist` folder, select `GlotonyTodo.exe`, and click the **Raw** button. 
+Its on github side of fault, To download the application, open the `dist` folder, select `GlotonyTodo_Setup.exe`, 
+and click the **Raw** button. Or click the **Download Raw File** Button
+Download GlotonyTodo Setup (.exe)
 The download will start automatically.
 thank you for understooding
 
